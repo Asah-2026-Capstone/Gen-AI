@@ -21,7 +21,7 @@ from pydantic import BaseModel, Field
 # 1. Muat model
 # ---------------------------------------------------------------------------
 # Model dimuat SEKALI saat server menyala, bukan setiap ada request.
-MODEL_PATH = Path(__file__).parent / "model" / "model.joblib"
+MODEL_PATH = Path(__file__).parent / "model.joblib"
 
 try:
     model = joblib.load(MODEL_PATH)
