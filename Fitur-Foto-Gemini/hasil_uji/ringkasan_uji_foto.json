@@ -1,0 +1,28 @@
+{
+  "model_gemini": "gemini-3.5-flash-lite",
+  "ringkasan": [
+    {
+      "versi_prompt": "v1",
+      "jumlah_foto": 26,
+      "json_valid_%": 100.0,
+      "buket_vs_bukan_benar_%": 96.2,
+      "bunga_utama_benar_%": 75.0,
+      "recall_semua_bunga_%": 60.8,
+      "warna_dominan_benar_%": 87.5,
+      "gaya_benar_%": 87.5,
+      "rata_waktu_detik": 2.99
+    },
+    {
+      "versi_prompt": "v2",
+      "jumlah_foto": 26,
+      "json_valid_%": 100.0,
+      "buket_vs_bukan_benar_%": 100.0,
+      "bunga_utama_benar_%": 91.7,
+      "recall_semua_bunga_%": 74.7,
+      "warna_dominan_benar_%": 91.7,
+      "gaya_benar_%": 95.8,
+      "rata_waktu_detik": 2.35
+    }
+  ],
+  "perubahan_prompt_v2": "v1 menolak foto bunga tangkai, menyebut aster sebagai krisan, dan mengosongkan bunga pada buket snack. v2 menambah aturan 8-11 untuk ketiga kasus itu dan warna ungu/magenta."
+}

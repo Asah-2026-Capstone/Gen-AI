@@ -1,0 +1,27 @@
+nama_file,json_valid,buket_benar,bunga_utama_benar,recall_bunga,warna_dominan_benar,gaya_benar,kunci_bunga,gemini_bunga,kunci_warna,gemini_warna,gemini_gaya,deskripsi,waktu_detik
+BKT-ANV-001_01.jpg,True,True,True,0.3333333333333333,True,True,mawar;calimero;tulip,mawar;lily;baby breath,merah,merah;pink;putih,buket,"Buket mewah dengan kombinasi mawar merah dan lily pink, sangat cantik kak.",2.97
+BKT-ANV-001_02.jpg,True,True,True,0.5,True,True,mawar;calimero,mawar;baby breath;pikok,putih,putih,buket,Buket mawar putih besar yang elegan dan menawan ini pasti disuka kak.,1.45
+BKT-ANV-001_03.jpg,True,True,True,1.0,True,True,mawar,mawar;baby breath,merah,merah;putih,buket,"Buket mawar merah elegan dengan hiasan baby breath, cocok untuk hadiah spesial kak.",1.83
+BKT-ULT-001_01.jpg,True,True,True,1.0,True,True,mawar;lily,mawar;lily;baby breath,pink;putih,pink;putih,buket,Buket besar mawar pink dan lily putih ini sangat cantik dan elegan kak.,4.95
+BKT-ULT-001_02.jpg,True,True,False,0.5,True,True,aster;matahari,matahari;krisan;baby breath;suyok,putih;kuning,kuning;putih;pink,buket,"Buket matahari cerah dipadu krisan dan baby breath, sangat cocok untuk kado spesial kak.",2.69
+BKT-WIS-001_01.jpg,True,True,False,0.0,True,False,aster,bunga lain,putih,putih,buket uang,"Buket wisuda dengan boneka teddy bear dan sentuhan putih, cocok untuk hadiah kelulusan kak.",5.15
+BMJ-UCP-001_01.jpg,True,True,True,0.6666666666666666,True,True,mawar;lily;bunga lain,mawar;lily;baby breath,putih,putih,bunga meja,Rangkaian bunga meja dominan putih ini tampak sangat elegan dan khidmat untuk berbelasungkawa kak.,3.28
+BNG-AST-PRP_01.jpg,True,True,False,0.0,True,True,aster,krisan,ungu,magenta;ungu,bunga tangkai,"Rangkaian krisan magenta yang segar di atas meja kayu, cantik banget buat dekorasi kak.",3.87
+BNG-LLY-PRP_01.jpg,True,True,True,1.0,False,True,lily,lily,ungu,pink;magenta,bunga tangkai,Bunga lily pink dalam vas kaca ini sangat elegan dan mempercantik ruangan kak.,6.29
+BNG-MTH-YLW_01.jpg,True,False,False,0.0,False,False,matahari,,kuning,,,"Foto belum dikenali sebagai buket bunga kak, coba foto lain ya.",3.54
+BNG-MWR-RED_01.jpg,True,True,True,1.0,True,False,mawar,mawar,merah,merah,bunga meja,Rangkaian bunga meja mawar merah segar yang sangat cantik dan elegan kak.,6.65
+CST-MNY-001_01.jpg,True,True,True,1.0,True,True,mawar;bunga lain,mawar;baby breath;bunga lain,merah;putih,merah;putih;biru,buket uang,"Buket mewah berisi mawar merah, baby breath, dan uang rupiah yang disusun cantik kak.",2.12
+PAP-DUK-001_01.jpg,True,True,False,0.0,True,True,aster;mawar,krisan,putih;kuning,kuning;putih,papan bunga,Papan bunga duka cita dengan krisan kuning dan putih untuk ungkapan belasungkawa kak.,3.28
+PAP-UCP-001_01.jpg,True,True,True,0.5,True,True,aster;suyok,krisan;aster,kuning;merah;putih,merah;kuning;putih,papan bunga,Papan bunga congratulations dengan kombinasi bunga cerah dan elegan kak.,2.51
+PAP-UCP-001_02.jpg,True,True,True,0.5,True,True,aster;suyok,gerbera;krisan;aster,kuning;merah;putih,kuning;merah;putih,papan bunga,Papan bunga ucapan selamat pernikahan yang megah dan penuh warna kak.,2.2
+STD-DUK-001_01.jpg,True,True,True,0.6666666666666666,True,True,mawar;lily;pikok,mawar;lily;baby breath,putih;hijau,putih,standing flower,Rangkaian bunga salib putih yang elegan ini sangat cocok untuk menyampaikan duka cita kak.,2.76
+STD-UCP-001_01.jpg,True,True,True,0.75,True,True,mawar;lily;aster;pikok,mawar;lily;krisan;aster,merah;pink;magenta;putih,merah;pink;putih,standing flower,Standing flower megah bernuansa merah dan pink ini cocok banget buat ucapan selamat kak!,2.62
+UJI-001.jpg,True,True,True,1.0,True,True,tulip;mawar,tulip;mawar;baby breath,ungu;pink,ungu;peach;putih,buket,"Buket tulip ungu dan mawar peach yang cantik banget, cocok untuk hadiah spesial kak.",2.61
+UJI-002.jpg,True,True,True,0.6666666666666666,True,True,mawar;aster;pikok,mawar;aster;baby breath,magenta;pink;putih,magenta;putih,buket,Buket mawar magenta dan aster putih ini cantik banget untuk hadiah spesial kak.,2.24
+UJI-003.jpg,True,True,True,1.0,True,True,lily;mawar;aster,lily;mawar;krisan;aster;pikok;baby breath,putih;pink;ungu;hijau,putih;pink;magenta,buket,Buket besar dengan dominasi bunga lily putih dan mawar pink yang cantik sekali kak.,3.87
+UJI-004.jpg,True,True,True,1.0,True,True,mawar;aster;pikok,mawar;aster;baby breath;pikok,merah;putih,putih;merah,buket,Buket mawar kombinasi warna merah dan putih ini tampak elegan dan menawan sekali kak.,1.45
+UJI-005.jpg,True,True,True,1.0,True,True,lily,lily,pink;magenta;putih,magenta;pink;putih,buket,"Buket bunga lily warna magenta, pink, dan putih ini terlihat sangat cantik dan elegan kak.",1.85
+BMJ-UCP-001_02.jpg,True,True,True,0.5,True,True,mawar;bunga lain,mawar;baby breath,merah;putih,merah;putih,bunga meja,"Rangkaian mawar merah dan putih yang disusun rapi di keranjang, terlihat elegan sekali kak.",3.14
+CST-SNK-001_01.jpg,True,True,False,0.0,False,True,bunga lain,,biru;putih,,buket snack,Buket snack nuansa biru yang cantik dan unik banget kak.,1.25
+ACC-CLP-001.jpg,True,True,,,,,,,,,,"Foto belum dikenali sebagai buket bunga kak, coba foto lain ya.",1.61
+ACC-KRF-001.jpg,True,True,,,,,,,,,,"Foto belum dikenali sebagai buket bunga kak, coba foto lain ya.",1.48
