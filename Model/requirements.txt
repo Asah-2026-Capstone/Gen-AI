@@ -1,0 +1,8 @@
+# Versi scikit-learn HARUS sama dengan saat model dilatih di Colab (output sel pertama notebook).
+scikit-learn==1.6.1
+# model.joblib disimpan dengan NumPy 2.x, jadi NumPy 1.x tidak bisa memuatnya.
+numpy>=2.0,<3
+joblib>=1.3
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
