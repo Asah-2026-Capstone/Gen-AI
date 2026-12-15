@@ -1,0 +1,529 @@
+text_id,raw_text,label,template_group,data_label
+AUG-000,min ada bunga untuk nikahan teman ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-001,mau pesan rangkaian nikahan teman budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-002,rekomendasi bunga yang cocok buat nikahan teman dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-003,"nikahan teman minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-004,"halo, butuh bunga buat nikahan teman hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-005,"pengen kasih buket pas nikahan teman, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-006,min ada bunga untuk kondangan ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-007,mau pesan rangkaian kondangan budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-008,rekomendasi bunga yang cocok buat kondangan dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-009,"kondangan minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-010,"halo, butuh bunga buat kondangan hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-011,"pengen kasih buket pas kondangan, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-012,min ada bunga untuk resepsi sepupu ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-013,mau pesan rangkaian resepsi sepupu budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-014,rekomendasi bunga yang cocok buat resepsi sepupu dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-015,"resepsi sepupu minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-016,"halo, butuh bunga buat resepsi sepupu hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-017,"pengen kasih buket pas resepsi sepupu, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-018,min ada bunga untuk wedding sahabat ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-019,mau pesan rangkaian wedding sahabat budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-020,rekomendasi bunga yang cocok buat wedding sahabat dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-021,"wedding sahabat minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-022,"halo, butuh bunga buat wedding sahabat hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-023,"pengen kasih buket pas wedding sahabat, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-024,min ada bunga untuk akad nikah ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-025,mau pesan rangkaian akad nikah budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-026,rekomendasi bunga yang cocok buat akad nikah dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-027,"akad nikah minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-028,"halo, butuh bunga buat akad nikah hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-029,"pengen kasih buket pas akad nikah, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-030,min ada bunga untuk kawinan tetangga ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-031,mau pesan rangkaian kawinan tetangga budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-032,rekomendasi bunga yang cocok buat kawinan tetangga dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-033,"kawinan tetangga minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-034,"halo, butuh bunga buat kawinan tetangga hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-035,"pengen kasih buket pas kawinan tetangga, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-036,min ada bunga untuk walimahan saudara ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-037,mau pesan rangkaian walimahan saudara budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-038,rekomendasi bunga yang cocok buat walimahan saudara dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-039,"walimahan saudara minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-040,"halo, butuh bunga buat walimahan saudara hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-041,"pengen kasih buket pas walimahan saudara, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-042,min ada bunga untuk ngunduh mantu ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-043,mau pesan rangkaian ngunduh mantu budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-044,rekomendasi bunga yang cocok buat ngunduh mantu dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-045,"ngunduh mantu minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-046,"halo, butuh bunga buat ngunduh mantu hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-047,"pengen kasih buket pas ngunduh mantu, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-048,min ada bunga untuk resepsi kakak ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-049,mau pesan rangkaian resepsi kakak budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-050,rekomendasi bunga yang cocok buat resepsi kakak dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-051,"resepsi kakak minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-052,"halo, butuh bunga buat resepsi kakak hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-053,"pengen kasih buket pas resepsi kakak, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-054,min ada bunga untuk pernikahan adat ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-055,mau pesan rangkaian pernikahan adat budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-056,rekomendasi bunga yang cocok buat pernikahan adat dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-057,"pernikahan adat minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-058,"halo, butuh bunga buat pernikahan adat hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-059,"pengen kasih buket pas pernikahan adat, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-060,min ada bunga untuk resepsi teman sma ga?,Pernikahan,AUG-T0,data contoh buatan tim Gen AI
+AUG-061,mau pesan rangkaian resepsi teman sma budget 150rb,Pernikahan,AUG-T1,data contoh buatan tim Gen AI
+AUG-062,rekomendasi bunga yang cocok buat resepsi teman sma dong,Pernikahan,AUG-T2,data contoh buatan tim Gen AI
+AUG-063,"resepsi teman sma minggu depan, enaknya bunga apa ya",Pernikahan,AUG-T3,data contoh buatan tim Gen AI
+AUG-064,"halo, butuh bunga buat resepsi teman sma hari sabtu",Pernikahan,AUG-T4,data contoh buatan tim Gen AI
+AUG-065,"pengen kasih buket pas resepsi teman sma, bisa kirim sore?",Pernikahan,AUG-T5,data contoh buatan tim Gen AI
+AUG-066,min ada bunga untuk valentine ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-067,mau pesan rangkaian valentine budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-068,rekomendasi bunga yang cocok buat valentine dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-069,"valentine minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-070,"halo, butuh bunga buat valentine hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-071,"pengen kasih buket pas valentine, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-072,min ada bunga untuk nembak cewek ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-073,mau pesan rangkaian nembak cewek budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-074,rekomendasi bunga yang cocok buat nembak cewek dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-075,"nembak cewek minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-076,"halo, butuh bunga buat nembak cewek hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-077,"pengen kasih buket pas nembak cewek, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-078,min ada bunga untuk anniversary sama pacar ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-079,mau pesan rangkaian anniversary sama pacar budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-080,rekomendasi bunga yang cocok buat anniversary sama pacar dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-081,"anniversary sama pacar minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-082,"halo, butuh bunga buat anniversary sama pacar hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-083,"pengen kasih buket pas anniversary sama pacar, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-084,min ada bunga untuk ngasih istri ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-085,mau pesan rangkaian ngasih istri budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-086,rekomendasi bunga yang cocok buat ngasih istri dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-087,"ngasih istri minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-088,"halo, butuh bunga buat ngasih istri hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-089,"pengen kasih buket pas ngasih istri, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-090,min ada bunga untuk ngasih suami ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-091,mau pesan rangkaian ngasih suami budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-092,rekomendasi bunga yang cocok buat ngasih suami dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-093,"ngasih suami minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-094,"halo, butuh bunga buat ngasih suami hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-095,"pengen kasih buket pas ngasih suami, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-096,min ada bunga untuk kencan pertama ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-097,mau pesan rangkaian kencan pertama budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-098,rekomendasi bunga yang cocok buat kencan pertama dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-099,"kencan pertama minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-100,"halo, butuh bunga buat kencan pertama hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-101,"pengen kasih buket pas kencan pertama, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-102,min ada bunga untuk dinner sama pacar ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-103,mau pesan rangkaian dinner sama pacar budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-104,rekomendasi bunga yang cocok buat dinner sama pacar dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-105,"dinner sama pacar minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-106,"halo, butuh bunga buat dinner sama pacar hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-107,"pengen kasih buket pas dinner sama pacar, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-108,min ada bunga untuk lamaran ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-109,mau pesan rangkaian lamaran budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-110,rekomendasi bunga yang cocok buat lamaran dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-111,"lamaran minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-112,"halo, butuh bunga buat lamaran hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-113,"pengen kasih buket pas lamaran, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-114,min ada bunga untuk tunangan ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-115,mau pesan rangkaian tunangan budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-116,rekomendasi bunga yang cocok buat tunangan dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-117,"tunangan minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-118,"halo, butuh bunga buat tunangan hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-119,"pengen kasih buket pas tunangan, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-120,min ada bunga untuk anniversary pernikahan ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-121,mau pesan rangkaian anniversary pernikahan budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-122,rekomendasi bunga yang cocok buat anniversary pernikahan dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-123,"anniversary pernikahan minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-124,"halo, butuh bunga buat anniversary pernikahan hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-125,"pengen kasih buket pas anniversary pernikahan, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-126,min ada bunga untuk balikan ga?,Romantis,AUG-T0,data contoh buatan tim Gen AI
+AUG-127,mau pesan rangkaian balikan budget 150rb,Romantis,AUG-T1,data contoh buatan tim Gen AI
+AUG-128,rekomendasi bunga yang cocok buat balikan dong,Romantis,AUG-T2,data contoh buatan tim Gen AI
+AUG-129,"balikan minggu depan, enaknya bunga apa ya",Romantis,AUG-T3,data contoh buatan tim Gen AI
+AUG-130,"halo, butuh bunga buat balikan hari sabtu",Romantis,AUG-T4,data contoh buatan tim Gen AI
+AUG-131,"pengen kasih buket pas balikan, bisa kirim sore?",Romantis,AUG-T5,data contoh buatan tim Gen AI
+AUG-132,min ada bunga untuk wisuda adik ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-133,mau pesan rangkaian wisuda adik budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-134,rekomendasi bunga yang cocok buat wisuda adik dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-135,"wisuda adik minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-136,"halo, butuh bunga buat wisuda adik hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-137,"pengen kasih buket pas wisuda adik, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-138,min ada bunga untuk wisudaan sepupu ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-139,mau pesan rangkaian wisudaan sepupu budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-140,rekomendasi bunga yang cocok buat wisudaan sepupu dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-141,"wisudaan sepupu minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-142,"halo, butuh bunga buat wisudaan sepupu hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-143,"pengen kasih buket pas wisudaan sepupu, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-144,min ada bunga untuk kelulusan kakak ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-145,mau pesan rangkaian kelulusan kakak budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-146,rekomendasi bunga yang cocok buat kelulusan kakak dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-147,"kelulusan kakak minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-148,"halo, butuh bunga buat kelulusan kakak hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-149,"pengen kasih buket pas kelulusan kakak, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-150,min ada bunga untuk graduation sahabat ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-151,mau pesan rangkaian graduation sahabat budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-152,rekomendasi bunga yang cocok buat graduation sahabat dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-153,"graduation sahabat minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-154,"halo, butuh bunga buat graduation sahabat hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-155,"pengen kasih buket pas graduation sahabat, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-156,min ada bunga untuk toga-an teman ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-157,mau pesan rangkaian toga-an teman budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-158,rekomendasi bunga yang cocok buat toga-an teman dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-159,"toga-an teman minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-160,"halo, butuh bunga buat toga-an teman hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-161,"pengen kasih buket pas toga-an teman, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-162,min ada bunga untuk lulus kuliah ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-163,mau pesan rangkaian lulus kuliah budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-164,rekomendasi bunga yang cocok buat lulus kuliah dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-165,"lulus kuliah minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-166,"halo, butuh bunga buat lulus kuliah hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-167,"pengen kasih buket pas lulus kuliah, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-168,min ada bunga untuk wisuda sma adik ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-169,mau pesan rangkaian wisuda sma adik budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-170,rekomendasi bunga yang cocok buat wisuda sma adik dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-171,"wisuda sma adik minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-172,"halo, butuh bunga buat wisuda sma adik hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-173,"pengen kasih buket pas wisuda sma adik, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-174,min ada bunga untuk wisudaan pacar ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-175,mau pesan rangkaian wisudaan pacar budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-176,rekomendasi bunga yang cocok buat wisudaan pacar dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-177,"wisudaan pacar minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-178,"halo, butuh bunga buat wisudaan pacar hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-179,"pengen kasih buket pas wisudaan pacar, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-180,min ada bunga untuk wisuda s2 kakak ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-181,mau pesan rangkaian wisuda s2 kakak budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-182,rekomendasi bunga yang cocok buat wisuda s2 kakak dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-183,"wisuda s2 kakak minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-184,"halo, butuh bunga buat wisuda s2 kakak hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-185,"pengen kasih buket pas wisuda s2 kakak, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-186,min ada bunga untuk graduation adik ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-187,mau pesan rangkaian graduation adik budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-188,rekomendasi bunga yang cocok buat graduation adik dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-189,"graduation adik minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-190,"halo, butuh bunga buat graduation adik hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-191,"pengen kasih buket pas graduation adik, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-192,min ada bunga untuk wisuda s1 teman ga?,Wisuda,AUG-T0,data contoh buatan tim Gen AI
+AUG-193,mau pesan rangkaian wisuda s1 teman budget 150rb,Wisuda,AUG-T1,data contoh buatan tim Gen AI
+AUG-194,rekomendasi bunga yang cocok buat wisuda s1 teman dong,Wisuda,AUG-T2,data contoh buatan tim Gen AI
+AUG-195,"wisuda s1 teman minggu depan, enaknya bunga apa ya",Wisuda,AUG-T3,data contoh buatan tim Gen AI
+AUG-196,"halo, butuh bunga buat wisuda s1 teman hari sabtu",Wisuda,AUG-T4,data contoh buatan tim Gen AI
+AUG-197,"pengen kasih buket pas wisuda s1 teman, bisa kirim sore?",Wisuda,AUG-T5,data contoh buatan tim Gen AI
+AUG-198,min ada bunga untuk sidang skripsi teman ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-199,mau pesan rangkaian sidang skripsi teman budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-200,rekomendasi bunga yang cocok buat sidang skripsi teman dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-201,"sidang skripsi teman minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-202,"halo, butuh bunga buat sidang skripsi teman hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-203,"pengen kasih buket pas sidang skripsi teman, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-204,min ada bunga untuk seminar proposal sahabat ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-205,mau pesan rangkaian seminar proposal sahabat budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-206,rekomendasi bunga yang cocok buat seminar proposal sahabat dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-207,"seminar proposal sahabat minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-208,"halo, butuh bunga buat seminar proposal sahabat hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-209,"pengen kasih buket pas seminar proposal sahabat, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-210,min ada bunga untuk ujian tesis kakak ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-211,mau pesan rangkaian ujian tesis kakak budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-212,rekomendasi bunga yang cocok buat ujian tesis kakak dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-213,"ujian tesis kakak minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-214,"halo, butuh bunga buat ujian tesis kakak hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-215,"pengen kasih buket pas ujian tesis kakak, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-216,min ada bunga untuk yudisium ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-217,mau pesan rangkaian yudisium budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-218,rekomendasi bunga yang cocok buat yudisium dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-219,"yudisium minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-220,"halo, butuh bunga buat yudisium hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-221,"pengen kasih buket pas yudisium, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-222,min ada bunga untuk kompre adik ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-223,mau pesan rangkaian kompre adik budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-224,rekomendasi bunga yang cocok buat kompre adik dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-225,"kompre adik minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-226,"halo, butuh bunga buat kompre adik hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-227,"pengen kasih buket pas kompre adik, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-228,min ada bunga untuk sidang ta ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-229,mau pesan rangkaian sidang ta budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-230,rekomendasi bunga yang cocok buat sidang ta dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-231,"sidang ta minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-232,"halo, butuh bunga buat sidang ta hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-233,"pengen kasih buket pas sidang ta, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-234,min ada bunga untuk seminar hasil sahabat ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-235,mau pesan rangkaian seminar hasil sahabat budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-236,rekomendasi bunga yang cocok buat seminar hasil sahabat dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-237,"seminar hasil sahabat minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-238,"halo, butuh bunga buat seminar hasil sahabat hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-239,"pengen kasih buket pas seminar hasil sahabat, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-240,min ada bunga untuk sidang tesis teman ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-241,mau pesan rangkaian sidang tesis teman budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-242,rekomendasi bunga yang cocok buat sidang tesis teman dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-243,"sidang tesis teman minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-244,"halo, butuh bunga buat sidang tesis teman hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-245,"pengen kasih buket pas sidang tesis teman, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-246,min ada bunga untuk ujian skripsi pacar ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-247,mau pesan rangkaian ujian skripsi pacar budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-248,rekomendasi bunga yang cocok buat ujian skripsi pacar dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-249,"ujian skripsi pacar minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-250,"halo, butuh bunga buat ujian skripsi pacar hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-251,"pengen kasih buket pas ujian skripsi pacar, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-252,min ada bunga untuk sidang akhir sahabat ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-253,mau pesan rangkaian sidang akhir sahabat budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-254,rekomendasi bunga yang cocok buat sidang akhir sahabat dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-255,"sidang akhir sahabat minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-256,"halo, butuh bunga buat sidang akhir sahabat hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-257,"pengen kasih buket pas sidang akhir sahabat, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-258,min ada bunga untuk sidang munaqosah teman ga?,Sidang,AUG-T0,data contoh buatan tim Gen AI
+AUG-259,mau pesan rangkaian sidang munaqosah teman budget 150rb,Sidang,AUG-T1,data contoh buatan tim Gen AI
+AUG-260,rekomendasi bunga yang cocok buat sidang munaqosah teman dong,Sidang,AUG-T2,data contoh buatan tim Gen AI
+AUG-261,"sidang munaqosah teman minggu depan, enaknya bunga apa ya",Sidang,AUG-T3,data contoh buatan tim Gen AI
+AUG-262,"halo, butuh bunga buat sidang munaqosah teman hari sabtu",Sidang,AUG-T4,data contoh buatan tim Gen AI
+AUG-263,"pengen kasih buket pas sidang munaqosah teman, bisa kirim sore?",Sidang,AUG-T5,data contoh buatan tim Gen AI
+AUG-264,min ada bunga untuk ultah mama ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-265,mau pesan rangkaian ultah mama budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-266,rekomendasi bunga yang cocok buat ultah mama dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-267,"ultah mama minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-268,"halo, butuh bunga buat ultah mama hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-269,"pengen kasih buket pas ultah mama, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-270,min ada bunga untuk birthday sahabat ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-271,mau pesan rangkaian birthday sahabat budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-272,rekomendasi bunga yang cocok buat birthday sahabat dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-273,"birthday sahabat minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-274,"halo, butuh bunga buat birthday sahabat hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-275,"pengen kasih buket pas birthday sahabat, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-276,min ada bunga untuk ulang tahun ayah ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-277,mau pesan rangkaian ulang tahun ayah budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-278,rekomendasi bunga yang cocok buat ulang tahun ayah dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-279,"ulang tahun ayah minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-280,"halo, butuh bunga buat ulang tahun ayah hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-281,"pengen kasih buket pas ulang tahun ayah, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-282,min ada bunga untuk hbd teman kantor ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-283,mau pesan rangkaian hbd teman kantor budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-284,rekomendasi bunga yang cocok buat hbd teman kantor dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-285,"hbd teman kantor minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-286,"halo, butuh bunga buat hbd teman kantor hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-287,"pengen kasih buket pas hbd teman kantor, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-288,min ada bunga untuk milad nenek ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-289,mau pesan rangkaian milad nenek budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-290,rekomendasi bunga yang cocok buat milad nenek dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-291,"milad nenek minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-292,"halo, butuh bunga buat milad nenek hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-293,"pengen kasih buket pas milad nenek, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-294,min ada bunga untuk sweet seventeen adik ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-295,mau pesan rangkaian sweet seventeen adik budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-296,rekomendasi bunga yang cocok buat sweet seventeen adik dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-297,"sweet seventeen adik minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-298,"halo, butuh bunga buat sweet seventeen adik hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-299,"pengen kasih buket pas sweet seventeen adik, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-300,min ada bunga untuk ulang tahun anak ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-301,mau pesan rangkaian ulang tahun anak budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-302,rekomendasi bunga yang cocok buat ulang tahun anak dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-303,"ulang tahun anak minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-304,"halo, butuh bunga buat ulang tahun anak hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-305,"pengen kasih buket pas ulang tahun anak, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-306,min ada bunga untuk birthday adik ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-307,mau pesan rangkaian birthday adik budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-308,rekomendasi bunga yang cocok buat birthday adik dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-309,"birthday adik minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-310,"halo, butuh bunga buat birthday adik hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-311,"pengen kasih buket pas birthday adik, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-312,min ada bunga untuk ulang tahun atasan ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-313,mau pesan rangkaian ulang tahun atasan budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-314,rekomendasi bunga yang cocok buat ulang tahun atasan dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-315,"ulang tahun atasan minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-316,"halo, butuh bunga buat ulang tahun atasan hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-317,"pengen kasih buket pas ulang tahun atasan, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-318,min ada bunga untuk hari ibu ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-319,mau pesan rangkaian hari ibu budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-320,rekomendasi bunga yang cocok buat hari ibu dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-321,"hari ibu minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-322,"halo, butuh bunga buat hari ibu hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-323,"pengen kasih buket pas hari ibu, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-324,min ada bunga untuk ultah sahabat ga?,Ulang Tahun,AUG-T0,data contoh buatan tim Gen AI
+AUG-325,mau pesan rangkaian ultah sahabat budget 150rb,Ulang Tahun,AUG-T1,data contoh buatan tim Gen AI
+AUG-326,rekomendasi bunga yang cocok buat ultah sahabat dong,Ulang Tahun,AUG-T2,data contoh buatan tim Gen AI
+AUG-327,"ultah sahabat minggu depan, enaknya bunga apa ya",Ulang Tahun,AUG-T3,data contoh buatan tim Gen AI
+AUG-328,"halo, butuh bunga buat ultah sahabat hari sabtu",Ulang Tahun,AUG-T4,data contoh buatan tim Gen AI
+AUG-329,"pengen kasih buket pas ultah sahabat, bisa kirim sore?",Ulang Tahun,AUG-T5,data contoh buatan tim Gen AI
+AUG-330,min ada bunga untuk grand opening toko ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-331,mau pesan rangkaian grand opening toko budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-332,rekomendasi bunga yang cocok buat grand opening toko dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-333,"grand opening toko minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-334,"halo, butuh bunga buat grand opening toko hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-335,"pengen kasih buket pas grand opening toko, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-336,min ada bunga untuk pembukaan cafe baru ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-337,mau pesan rangkaian pembukaan cafe baru budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-338,rekomendasi bunga yang cocok buat pembukaan cafe baru dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-339,"pembukaan cafe baru minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-340,"halo, butuh bunga buat pembukaan cafe baru hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-341,"pengen kasih buket pas pembukaan cafe baru, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-342,min ada bunga untuk launching kantor ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-343,mau pesan rangkaian launching kantor budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-344,rekomendasi bunga yang cocok buat launching kantor dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-345,"launching kantor minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-346,"halo, butuh bunga buat launching kantor hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-347,"pengen kasih buket pas launching kantor, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-348,min ada bunga untuk peresmian cabang ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-349,mau pesan rangkaian peresmian cabang budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-350,rekomendasi bunga yang cocok buat peresmian cabang dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-351,"peresmian cabang minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-352,"halo, butuh bunga buat peresmian cabang hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-353,"pengen kasih buket pas peresmian cabang, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-354,min ada bunga untuk opening klinik ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-355,mau pesan rangkaian opening klinik budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-356,rekomendasi bunga yang cocok buat opening klinik dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-357,"opening klinik minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-358,"halo, butuh bunga buat opening klinik hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-359,"pengen kasih buket pas opening klinik, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-360,min ada bunga untuk buka usaha baru ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-361,mau pesan rangkaian buka usaha baru budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-362,rekomendasi bunga yang cocok buat buka usaha baru dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-363,"buka usaha baru minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-364,"halo, butuh bunga buat buka usaha baru hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-365,"pengen kasih buket pas buka usaha baru, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-366,min ada bunga untuk grand opening butik ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-367,mau pesan rangkaian grand opening butik budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-368,rekomendasi bunga yang cocok buat grand opening butik dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-369,"grand opening butik minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-370,"halo, butuh bunga buat grand opening butik hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-371,"pengen kasih buket pas grand opening butik, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-372,min ada bunga untuk pembukaan toko roti ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-373,mau pesan rangkaian pembukaan toko roti budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-374,rekomendasi bunga yang cocok buat pembukaan toko roti dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-375,"pembukaan toko roti minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-376,"halo, butuh bunga buat pembukaan toko roti hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-377,"pengen kasih buket pas pembukaan toko roti, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-378,min ada bunga untuk ulang tahun toko ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-379,mau pesan rangkaian ulang tahun toko budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-380,rekomendasi bunga yang cocok buat ulang tahun toko dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-381,"ulang tahun toko minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-382,"halo, butuh bunga buat ulang tahun toko hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-383,"pengen kasih buket pas ulang tahun toko, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-384,min ada bunga untuk ulang tahun lembaga ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-385,mau pesan rangkaian ulang tahun lembaga budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-386,rekomendasi bunga yang cocok buat ulang tahun lembaga dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-387,"ulang tahun lembaga minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-388,"halo, butuh bunga buat ulang tahun lembaga hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-389,"pengen kasih buket pas ulang tahun lembaga, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-390,min ada bunga untuk pembukaan salon ga?,Peresmian,AUG-T0,data contoh buatan tim Gen AI
+AUG-391,mau pesan rangkaian pembukaan salon budget 150rb,Peresmian,AUG-T1,data contoh buatan tim Gen AI
+AUG-392,rekomendasi bunga yang cocok buat pembukaan salon dong,Peresmian,AUG-T2,data contoh buatan tim Gen AI
+AUG-393,"pembukaan salon minggu depan, enaknya bunga apa ya",Peresmian,AUG-T3,data contoh buatan tim Gen AI
+AUG-394,"halo, butuh bunga buat pembukaan salon hari sabtu",Peresmian,AUG-T4,data contoh buatan tim Gen AI
+AUG-395,"pengen kasih buket pas pembukaan salon, bisa kirim sore?",Peresmian,AUG-T5,data contoh buatan tim Gen AI
+AUG-396,min ada bunga untuk melayat ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-397,mau pesan rangkaian melayat budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-398,rekomendasi bunga yang cocok buat melayat dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-399,"melayat minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-400,"halo, butuh bunga buat melayat hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-401,"pengen kasih buket pas melayat, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-402,min ada bunga untuk tetangga meninggal ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-403,mau pesan rangkaian tetangga meninggal budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-404,rekomendasi bunga yang cocok buat tetangga meninggal dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-405,"tetangga meninggal minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-406,"halo, butuh bunga buat tetangga meninggal hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-407,"pengen kasih buket pas tetangga meninggal, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-408,min ada bunga untuk belasungkawa rekan kerja ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-409,mau pesan rangkaian belasungkawa rekan kerja budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-410,rekomendasi bunga yang cocok buat belasungkawa rekan kerja dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-411,"belasungkawa rekan kerja minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-412,"halo, butuh bunga buat belasungkawa rekan kerja hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-413,"pengen kasih buket pas belasungkawa rekan kerja, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-414,min ada bunga untuk takziah ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-415,mau pesan rangkaian takziah budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-416,rekomendasi bunga yang cocok buat takziah dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-417,"takziah minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-418,"halo, butuh bunga buat takziah hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-419,"pengen kasih buket pas takziah, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-420,min ada bunga untuk wafatnya kakek teman ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-421,mau pesan rangkaian wafatnya kakek teman budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-422,rekomendasi bunga yang cocok buat wafatnya kakek teman dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-423,"wafatnya kakek teman minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-424,"halo, butuh bunga buat wafatnya kakek teman hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-425,"pengen kasih buket pas wafatnya kakek teman, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-426,min ada bunga untuk turut berduka ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-427,mau pesan rangkaian turut berduka budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-428,rekomendasi bunga yang cocok buat turut berduka dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-429,"turut berduka minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-430,"halo, butuh bunga buat turut berduka hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-431,"pengen kasih buket pas turut berduka, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-432,min ada bunga untuk pemakaman kakek teman ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-433,mau pesan rangkaian pemakaman kakek teman budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-434,rekomendasi bunga yang cocok buat pemakaman kakek teman dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-435,"pemakaman kakek teman minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-436,"halo, butuh bunga buat pemakaman kakek teman hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-437,"pengen kasih buket pas pemakaman kakek teman, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-438,min ada bunga untuk pemakaman kerabat ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-439,mau pesan rangkaian pemakaman kerabat budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-440,rekomendasi bunga yang cocok buat pemakaman kerabat dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-441,"pemakaman kerabat minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-442,"halo, butuh bunga buat pemakaman kerabat hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-443,"pengen kasih buket pas pemakaman kerabat, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-444,min ada bunga untuk kematian nenek ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-445,mau pesan rangkaian kematian nenek budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-446,rekomendasi bunga yang cocok buat kematian nenek dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-447,"kematian nenek minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-448,"halo, butuh bunga buat kematian nenek hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-449,"pengen kasih buket pas kematian nenek, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-450,min ada bunga untuk berduka keluarga teman ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-451,mau pesan rangkaian berduka keluarga teman budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-452,rekomendasi bunga yang cocok buat berduka keluarga teman dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-453,"berduka keluarga teman minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-454,"halo, butuh bunga buat berduka keluarga teman hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-455,"pengen kasih buket pas berduka keluarga teman, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-456,min ada bunga untuk kepergian om teman ga?,Dukacita,AUG-T0,data contoh buatan tim Gen AI
+AUG-457,mau pesan rangkaian kepergian om teman budget 150rb,Dukacita,AUG-T1,data contoh buatan tim Gen AI
+AUG-458,rekomendasi bunga yang cocok buat kepergian om teman dong,Dukacita,AUG-T2,data contoh buatan tim Gen AI
+AUG-459,"kepergian om teman minggu depan, enaknya bunga apa ya",Dukacita,AUG-T3,data contoh buatan tim Gen AI
+AUG-460,"halo, butuh bunga buat kepergian om teman hari sabtu",Dukacita,AUG-T4,data contoh buatan tim Gen AI
+AUG-461,"pengen kasih buket pas kepergian om teman, bisa kirim sore?",Dukacita,AUG-T5,data contoh buatan tim Gen AI
+AUG-462,min ada bunga untuk teman yang dirawat ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-463,mau pesan rangkaian teman yang dirawat budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-464,rekomendasi bunga yang cocok buat teman yang dirawat dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-465,"teman yang dirawat minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-466,"halo, butuh bunga buat teman yang dirawat hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-467,"pengen kasih buket pas teman yang dirawat, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-468,min ada bunga untuk sahabat lagi sedih ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-469,mau pesan rangkaian sahabat lagi sedih budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-470,rekomendasi bunga yang cocok buat sahabat lagi sedih dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-471,"sahabat lagi sedih minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-472,"halo, butuh bunga buat sahabat lagi sedih hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-473,"pengen kasih buket pas sahabat lagi sedih, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-474,min ada bunga untuk jenguk orang sakit ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-475,mau pesan rangkaian jenguk orang sakit budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-476,rekomendasi bunga yang cocok buat jenguk orang sakit dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-477,"jenguk orang sakit minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-478,"halo, butuh bunga buat jenguk orang sakit hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-479,"pengen kasih buket pas jenguk orang sakit, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-480,min ada bunga untuk teman yang lagi down ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-481,mau pesan rangkaian teman yang lagi down budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-482,rekomendasi bunga yang cocok buat teman yang lagi down dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-483,"teman yang lagi down minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-484,"halo, butuh bunga buat teman yang lagi down hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-485,"pengen kasih buket pas teman yang lagi down, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-486,min ada bunga untuk cepat sembuh ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-487,mau pesan rangkaian cepat sembuh budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-488,rekomendasi bunga yang cocok buat cepat sembuh dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-489,"cepat sembuh minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-490,"halo, butuh bunga buat cepat sembuh hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-491,"pengen kasih buket pas cepat sembuh, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-492,min ada bunga untuk adik lagi stres ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-493,mau pesan rangkaian adik lagi stres budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-494,rekomendasi bunga yang cocok buat adik lagi stres dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-495,"adik lagi stres minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-496,"halo, butuh bunga buat adik lagi stres hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-497,"pengen kasih buket pas adik lagi stres, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-498,min ada bunga untuk semangat ujian sekolah adik ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-499,mau pesan rangkaian semangat ujian sekolah adik budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-500,rekomendasi bunga yang cocok buat semangat ujian sekolah adik dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-501,"semangat ujian sekolah adik minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-502,"halo, butuh bunga buat semangat ujian sekolah adik hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-503,"pengen kasih buket pas semangat ujian sekolah adik, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-504,min ada bunga untuk teman mau ujian masuk kuliah ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-505,mau pesan rangkaian teman mau ujian masuk kuliah budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-506,rekomendasi bunga yang cocok buat teman mau ujian masuk kuliah dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-507,"teman mau ujian masuk kuliah minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-508,"halo, butuh bunga buat teman mau ujian masuk kuliah hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-509,"pengen kasih buket pas teman mau ujian masuk kuliah, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-510,min ada bunga untuk teman lagi galau ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-511,mau pesan rangkaian teman lagi galau budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-512,rekomendasi bunga yang cocok buat teman lagi galau dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-513,"teman lagi galau minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-514,"halo, butuh bunga buat teman lagi galau hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-515,"pengen kasih buket pas teman lagi galau, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-516,min ada bunga untuk adik patah hati ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-517,mau pesan rangkaian adik patah hati budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-518,rekomendasi bunga yang cocok buat adik patah hati dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-519,"adik patah hati minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-520,"halo, butuh bunga buat adik patah hati hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-521,"pengen kasih buket pas adik patah hati, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
+AUG-522,min ada bunga untuk teman lagi kecewa ga?,Penyemangat,AUG-T0,data contoh buatan tim Gen AI
+AUG-523,mau pesan rangkaian teman lagi kecewa budget 150rb,Penyemangat,AUG-T1,data contoh buatan tim Gen AI
+AUG-524,rekomendasi bunga yang cocok buat teman lagi kecewa dong,Penyemangat,AUG-T2,data contoh buatan tim Gen AI
+AUG-525,"teman lagi kecewa minggu depan, enaknya bunga apa ya",Penyemangat,AUG-T3,data contoh buatan tim Gen AI
+AUG-526,"halo, butuh bunga buat teman lagi kecewa hari sabtu",Penyemangat,AUG-T4,data contoh buatan tim Gen AI
+AUG-527,"pengen kasih buket pas teman lagi kecewa, bisa kirim sore?",Penyemangat,AUG-T5,data contoh buatan tim Gen AI
