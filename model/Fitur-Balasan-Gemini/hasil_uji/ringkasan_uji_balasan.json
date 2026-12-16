@@ -1,0 +1,21 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "jumlah_kasus": 19,
+  "kasus_dijawab_gemini": 18,
+  "jumlah_produk_dinilai": 54,
+  "id_lengkap_persen": 100.0,
+  "tanpa_id_asing_persen": 100.0,
+  "pembuka_1_kalimat_persen": 100.0,
+  "dijawab_persen": 100.0,
+  "tanpa_harga_persen": 98.1,
+  "tanpa_kata_terlarang_persen": 100.0,
+  "makna_1_kalimat_persen": 100.0,
+  "alasan_1_2_kalimat_persen": 100.0,
+  "tanpa_emoji_persen": 100.0,
+  "tanpa_bunga_asing_persen": 100.0,
+  "lolos_semua_persen": 98.1,
+  "teks_gemini_dipakai_persen": 98.1,
+  "rata_waktu_detik": 1.27,
+  "maks_waktu_detik": 1.52,
+  "melewati_8_detik": 0
+}
