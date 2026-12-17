@@ -5,7 +5,15 @@ Layanan AI untuk bot asisten bunga di website Syam Florist (Capstone Asah 2026, 
 - Model: TF-IDF + Logistic Regression (scikit-learn), dilatih oleh tim Gen AI dari dataset tim Data Science.
 - Serving: FastAPI ([`main.py`](main.py)), dengan dokumentasi Swagger di `/docs`.
 - Notebook pelatihan dan perbandingan model: [`model.ipynb`](model.ipynb).
-- File model: [`model.joblib`](model.joblib). Salinan di Google Drive: (isi tautan Google Drive, akses lihat dan unduh).
+- File model: [`model.joblib`](model.joblib). Salinan di Google Drive: (https://drive.google.com/uc?export=download&id=1IaIzu103rgngVOaR3sEMiJJfqiCFblQ5).
+- Fitur tambahan generatif: Gemini API menulis teks penjelasan untuk produk rekomendasi (`/generate-reply`). Detail ada di [`Fitur-Balasan-Gemini/README.md`](Fitur-Balasan-Gemini/README.md).
+
+| Endpoint | Fungsi | Dokumentasi |
+|---|---|---|
+| `POST /predict-need` | Menebak acara dan membaca anggaran (model Logistic Regression) | [Bagian 7](#7-kontrak-api) di README ini |
+| `POST /generate-reply` | Menulis pembuka dan deskripsi produk rekomendasi (Gemini API) | [`Fitur-Balasan-Gemini/README.md`](Fitur-Balasan-Gemini/README.md) |
+| `GET /health` | Cek layanan hidup dan model berhasil dimuat | [Bagian 7](#7-kontrak-api) di README ini |
+| `GET /labels` | Daftar 8 label acara | [Bagian 7](#7-kontrak-api) di README ini |
 
 ---
 
@@ -252,6 +260,7 @@ Dua pertanyaan masih lolos: "minta nomor hp pemilik toko sebelah" (Peresmian, 0,
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+cp .env.example .env               # Windows: copy .env.example .env, lalu isi GEMINI_API_KEY
 uvicorn main:app --reload
 ```
 
@@ -270,14 +279,32 @@ curl -X POST http://127.0.0.1:8000/predict-need \
 | Nama | Default | Keterangan |
 |---|---|---|
 | `CONFIDENCE_THRESHOLD` | `0.55` | Batas confidence. Di bawah angka ini bot memakai fallback. |
+| `GEMINI_API_KEY` | (kosong) | API key Gemini untuk `/generate-reply`. Wajib diisi agar Gemini dipakai. Jika kosong, `/generate-reply` memakai deskripsi produk dari database. |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Nama model Gemini. |
+| `GEMINI_TIMEOUT_DETIK` | `8` | Batas waktu menunggu Gemini. Jika lewat, dipakai deskripsi dari database. |
+| `CACHE_JAM` | `6` | Lama teks Gemini disimpan untuk acara dan produk yang sama. |
+
+Di laptop, variabel ini diisi di file `.env` (salin dari [`.env.example`](.env.example)). Di Render, diisi di menu Environment. API key tidak boleh ditulis di kode atau di-commit ke GitHub.
 
 ### 6.3 Deploy ke Render
+
+Layanan FastAPI dan modelnya dikembangkan oleh tim Gen AI. Deploy ke Render dilakukan oleh tim AI Full-Stack (Irfan), yang juga menghubungkan layanan ini ke backend Express. Tim Gen AI menyiapkan kode, `requirements.txt`, dan daftar environment variable, lalu menguji URL hasil deploy.
+
+| Bagian | Dikerjakan oleh |
+|---|---|
+| Model Logistic Regression, notebook, preprocessing, `/predict-need` | Charissa (Gen AI) |
+| Fitur Gemini `/generate-reply`, prompt, dan uji balasan | Kokom (Gen AI) |
+| Dataset kalimat pelanggan dan katalog produk | Revata (Data Science) |
+| Deploy ke Render dan integrasi dengan backend Express | Irfan (AI Full-Stack) |
+
+Langkah deploy:
 
 1. Buat Web Service baru dari repositori ini.
 2. Runtime: Python 3.
 3. Build command: `pip install -r requirements.txt`
 4. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-5. Setelah deploy, buka `https://<nama-service>.onrender.com/health`. Pastikan `model_loaded` bernilai `true`.
+5. Environment: `PYTHON_VERSION=3.11.9`, `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.5-flash-lite`, dan `CONFIDENCE_THRESHOLD=0.55`.
+6. Setelah deploy, buka `https://<nama-service>.onrender.com/health`. Pastikan `model_loaded` bernilai `true`.
 
 Server Render tier gratis "tidur" saat tidak dipakai, jadi request pertama bisa lambat. Buka `/health` beberapa menit sebelum demo.
 
@@ -292,7 +319,8 @@ Layanan ini dipanggil oleh backend Express, bukan langsung dari frontend.
 Pembagian tugas:
 
 - FastAPI: menebak acara (`predicted_event`), menghitung confidence, membaca anggaran dari teks, dan memutuskan fallback.
-- Express: mencari produk dengan `event_tags = predicted_event`, stok > 0, dan harga ≤ `max_budget`.
+- Express: mencari produk yang `event_tags`-nya berisi `predicted_event`, stoknya tersedia, dan harga ≤ `max_budget`.
+- FastAPI (`/generate-reply`): menulis teks untuk produk yang sudah dipilih Express. Gemini tidak memilih produk. Kontraknya ada di [`Fitur-Balasan-Gemini/README.md`](Fitur-Balasan-Gemini/README.md).
 
 ### `POST /predict-need`
 
@@ -335,8 +363,14 @@ Response 200, confidence di bawah ambang (kalimat tidak jelas atau di luar topik
 
 Cara backend memakai response:
 
-- `fallback_used: false` → ambil maksimal 3 produk dengan tag acara = `predicted_event`, stok > 0, dan harga ≤ `max_budget`. Jika `max_budget` bernilai `null`, jangan filter harga.
-- `fallback_used: true` → tampilkan `message` ke pelanggan, jangan tampilkan produk.
+- `fallback_used: false` → ambil maksimal 3 produk dengan tag acara = `predicted_event`, stok tersedia, dan harga ≤ `max_budget`. Jika `max_budget` bernilai `null`, jangan filter harga. Lalu panggil `POST /generate-reply` dengan produk tersebut.
+- `fallback_used: true` → tampilkan `message` ke pelanggan, jangan tampilkan produk, dan jangan panggil `/generate-reply`.
+- Jika pelanggan tidak mengisi anggaran, jangan kirim `max_budget: 0`. Angka 0 dianggap anggaran sehingga anggaran di teks diabaikan. Hapus field-nya atau kirim `null`.
+
+Catatan untuk katalog produk (`catalog_recommendation_ready.csv` dari tim Data Science):
+
+- `event_tags` bisa berisi beberapa acara dipisah koma (misalnya `"Romantis, Pernikahan"`). Pecah per koma sebelum dicocokkan dengan `predicted_event`.
+- Katalog tidak punya stok berupa angka, hanya `stock_status` (`Ready` / `Pre-Order`).
 
 Aturan pembacaan anggaran (`max_budget`):
 
@@ -396,6 +430,16 @@ Jika layanan tidak bisa dihubungi sama sekali (timeout atau server mati), backen
 ├── data_augmentasi.csv  # Data latih tambahan buatan tim Gen AI
 ├── confusion_matrix.png # Confusion matrix data uji (dari notebook)
 ├── requirements.txt
+├── .env.example       # Contoh isi .env (API key dikosongkan)
+├── app/               # Fitur tambahan generatif (Gemini)
+│   ├── balasan.py         # Endpoint /generate-reply
+│   ├── gemini_reply.py    # Prompt, pemanggilan Gemini, pengecekan jawaban, cache
+│   └── prompts/
+│       └── balasan_rekomendasi.txt  # Prompt terstruktur
+├── Fitur-Balasan-Gemini/
+│   ├── README.md          # Dokumentasi fitur Gemini dan kontrak /generate-reply
+│   ├── uji_balasan_gemini.ipynb  # Notebook uji (Colab)
+│   └── hasil_uji/         # Hasil uji
 └── README.md
 ```
 
@@ -410,9 +454,13 @@ Jika layanan tidak bisa dihubungi sama sekali (timeout atau server mati), backen
 | Data augmentasi | Disusun tim Gen AI, data contoh | Menambah variasi data latih |
 | Kamus slang | Disusun tim Gen AI | Normalisasi teks |
 | Aturan pembacaan anggaran | Disusun tim Gen AI | Mengambil anggaran dari teks |
+| Katalog produk (`catalog_recommendation_ready.csv`) | Tim Data Science A26-CS113, data asli toko | Data produk untuk rekomendasi dan teks Gemini |
+| Prompt balasan rekomendasi | Disusun tim Gen AI | Instruksi untuk Gemini |
 | [scikit-learn](https://scikit-learn.org) | Open source (BSD) | TF-IDF, Naive Bayes, Logistic Regression, metrik |
 | [pandas](https://pandas.pydata.org), [NumPy](https://numpy.org) | Open source (BSD) | Pengolahan data |
 | [Matplotlib](https://matplotlib.org), [seaborn](https://seaborn.pydata.org) | Open source | Visualisasi di notebook |
 | [joblib](https://joblib.readthedocs.io) | Open source (BSD) | Menyimpan dan memuat model |
 | [FastAPI](https://fastapi.tiangolo.com), [Uvicorn](https://www.uvicorn.org), [Pydantic](https://docs.pydantic.dev) | Open source (MIT/BSD) | REST API dan validasi input |
+| [Gemini API](https://ai.google.dev) melalui [google-genai](https://pypi.org/project/google-genai/) | Google (API key gratis dari Google AI Studio) | Menulis teks deskripsi produk rekomendasi |
+| [python-dotenv](https://pypi.org/project/python-dotenv/) | Open source (BSD) | Membaca API key dari file `.env` |
 | Google Colab | Google | Lingkungan pelatihan |
