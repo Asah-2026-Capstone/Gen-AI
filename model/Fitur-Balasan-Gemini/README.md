@@ -9,7 +9,7 @@ Tanpa fitur ini, kartu produk hanya berisi deskripsi tetap dari database, sama u
 Dengan fitur ini, bot menjelaskan arti bunga dan **kenapa** produk cocok untuk kebutuhan pelanggan itu.
 
 Fitur ini menggantikan rencana awal fitur foto (`/analyze-image`). Eksperimen fitur foto tetap
-didokumentasikan di folder `Fitur-Foto-Gemini/` sebagai eksplorasi awal.
+didokumentasikan di repo [syam_florist/Gen-AI-main/Fitur-Foto-Gemini](https://github.com/Asah-2026-Capstone/syam_florist/tree/main/Gen-AI-main/Fitur-Foto-Gemini) sebagai eksplorasi awal.
 
 ## Cara kerja (sistem hibrida)
 
